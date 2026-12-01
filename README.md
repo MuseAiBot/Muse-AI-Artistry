@@ -1,3 +1,14 @@
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=Muse-AI-Artistry&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="Muse-AI-Artistry banner" />
+# Muse-AI-Artistry
+> MuseAI creative systems archive - a visual archive of creative AI concepts and imagined interfaces across nine interactive galleries, with a Premium collection.
+![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
+![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
+![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
+</div>
+
+---
+
 ![MuseAiBot header](docs/header.png)
 
 # MuseAI — creative systems archive
