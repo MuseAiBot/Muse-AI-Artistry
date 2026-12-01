@@ -1,3 +1,5 @@
+![MuseAiBot header](docs/header.png)
+
 # MuseAI — creative systems archive
 
 A visual archive of creative AI concepts, imagined interfaces, and ideas in motion. The site includes nine interactive galleries, local image assets, and a Premium collection protected by Cloudflare Pages Functions.
