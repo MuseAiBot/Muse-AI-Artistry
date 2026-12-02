@@ -6,6 +6,12 @@
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 </div>
+## Screenshots
+
+![comic-01-creative-chaos](assets/promo/comic-01-creative-chaos.webp)
+
+![comic-02-ask-before-launch](assets/promo/comic-02-ask-before-launch.webp)
+
 
 ---
 
