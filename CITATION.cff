@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Muse-AI-Artistry, please cite it as below."
+type: software
+title: Muse-AI-Artistry
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "MuseAI creative systems archive - a visual archive of creative AI concepts and imagined interfaces across nine interactive galleries, with a Premium collection."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Muse-AI-Artistry"
+url: "https://museaibot.github.io/Muse-AI-Artistry/"
+license: MIT
+keywords:
+  - muse-ai
+  - museai
+  - museaiagent
+  - museaiagentic
+  - museaiagents
+  - museaibymeta
+  - museaichat
+  - museaicodes

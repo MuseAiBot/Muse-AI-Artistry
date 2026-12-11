@@ -1,15 +1,17 @@
 ---
 name: Bug report
-about: Report a problem on the MuseAI site
-title: "[Bug] "
+about: Something in Muse-AI-Artistry is wrong or unclear
+title: ""
 labels: bug
-assignees: ''
+assignees: ""
 ---
 
-**Page / browser**
+## What is wrong
 
-**What happened?**
+## Where
 
-**Expected behavior**
+- File and section:
 
-**Steps to reproduce**
+## What should it say instead
+
+## What you tested, if anything
